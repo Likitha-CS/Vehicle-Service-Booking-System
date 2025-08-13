@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle Service Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Vehicle Service Booking System</h1>
+    <form action="VehicleServiceBooking" method="post">
+        <input type="text" name="name" placeholder="Customer Name" required><br><br>
+        <input type="text" name="phone" placeholder="Phone Number" required><br><br>
+        <input type="text" name="vehicle" placeholder="Vehicle Model" required><br><br>
+        
+        <label>Service Type:</label>
+        <select name="serviceType" required>
+            <option value="">--Select--</option>
+            <option value="Oil Change">Oil Change</option>
+            <option value="Full Service">Full Service</option>
+            <option value="Engine Repair">Engine Repair</option>
+            <option value="Brake Check">Brake Check</option>
+        </select><br><br>
+
+        <label>Booking Date:</label>
+        <input type="date" name="date" required><br><br>
+
+        <button type="submit">Book Service</button>
+    </form>
+</body>
+</html>
